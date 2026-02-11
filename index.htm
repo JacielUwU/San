@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>¿Quieres ser mi San Valentín?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 id="mensaje">💌 ¿Quieres ser mi San Valentín? 💌</h1>
+  <button id="si">¡Sí! 💕</button>
+  <button id="no">No 😢</button>
+
+  <div id="corazones"></div>
+
+  <!-- Ventana flotante (modal) para encuesta -->
+  <div id="modal" class="modal">
+    <div class="modal-contenido">
+      <h2>Antes de continuar...</h2>
+      <p>Por favor escribe tu nombre 💌</p>
+      <input type="text" id="nombre" placeholder="Tu nombre aquí...">
+      <button id="confirmar">Confirmar</button>
+    </div>
+  </div>
+
+  <!-- Ventana flotante para mensaje romántico -->
+  <div id="modalAmor" class="modal">
+    <div class="modal-contenido">
+      <span id="cerrar">&times;</span>
+      <div id="mensajeAmor"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
